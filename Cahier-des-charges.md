@@ -1,6 +1,6 @@
 # Spécifications
 
-## APP
+## Application
 * Techno : Kotlin, Android
 * Capteurs : NFC, Wifi, accéléromètre
 * Support visé : smartphones / tablettes
@@ -14,7 +14,14 @@ Contraintes respectées :
 * Communication wifi et NFC
 
 # Principe
-Aria Helper est une application permettant de faciliter les parties du jeu de rôle papier "Aria" basé sur l'univers de [Game of rôle](https://gameofroles.wiki/view/Accueil)
+
+## Basique
+Aria Helper est une application permettant de faciliter les parties du jeu de rôle papier "Aria" basé sur l'univers de [Game of rôle](https://gameofroles.wiki/view/Accueil)\
+\
+Durant les parties de jeu de rôle, la gestion des personnages (points de vie, seuils de compétence, etc...) et de l'équipement sur feuilles de papier peut vite se révéler fastidieuse. Aria helper vise à répondre à cette problématique en offrant un management personnage par personnage.
+
+## Services offerts
+
 
 # Exemple d'utilisation
 
