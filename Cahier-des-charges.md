@@ -20,6 +20,10 @@ Aria Helper est une application permettant de faciliter les parties du jeu de r�
 \
 Durant les parties de jeu de rôle, la gestion des personnages (points de vie, seuils de compétence, etc...) et de l'équipement sur feuilles de papier peut vite se révéler fastidieuse. Aria helper vise à répondre à cette problématique en offrant un management personnage par personnage.
 
+## Inspiration
+Le jeu de rôle Donjon et Dragon, le référent en matière de jeux de rôle, dispose d'une application d'aide à la gestion du jeu : [D&D Beyond](https://www.dndbeyond.com/). Certains visuels (personnages, équipements) peuvent servir d'inspiration pour Aria Helper.
+
+
 ## Services offerts
 
 * Gestion des personnages
