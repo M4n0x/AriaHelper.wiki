@@ -34,7 +34,7 @@ Durant les parties de jeu de rôle, la gestion des personnages (points de vie, s
 * Gestion de l'inventaire
     * Ajouter/Modifier/Supprimer un équipement
     * Gestion de l'argent : pièce de cuivre (pc), pièce d'argent (pa), pièce d'or (po)
-    * Possibilité de partager l'équipement par contact NFC
+    * Possibilité de partager l'équipement ou po par contact NFC
 
 ### Feature ++
 
