@@ -22,6 +22,25 @@ Durant les parties de jeu de rôle, la gestion des personnages (points de vie, s
 
 ## Services offerts
 
+* Gestion des personnages
+    * Fiche de personnage
+        * Vue avec un résumé du personnage (caractéristiques)
+        * Possibilité de paramétrer les caractéristiques et de changer en tout temps
+        * Possibilité de "topper" certaines caractéristiques
+    * Possibilité de changer de personnage
+        * Un "environnement" par personnage
+* Possibilité de lancer des dés
+    * Au minimum : d6, d10, d100
+* Gestion de l'inventaire
+    * Ajouter/Modifier/Supprimer un équipement
+    * Gestion de l'argent : pièce de cuivre (pc), pièce d'argent (pa), pièce d'or (po)
+    * Possibilité de partager l'équipement par contact NFC
+
+### Feature ++
+
+* Gestion d'un mode MJ (page dédiée ?)
+    * Possibilité de distribuer des loots aux joueurs
+    * Gérée par connexion wifi
 
 # Fin phase analyse
 La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Mockup-&-use-cases)
