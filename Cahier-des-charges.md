@@ -22,9 +22,13 @@ Durant les parties de jeu de rôle, la gestion des personnages (points de vie, s
 
 ## Inspiration
 Le jeu de rôle Donjon et Dragon, le référent en matière de jeux de rôle, dispose d'une application d'aide à la gestion du jeu : [D&D Beyond](https://www.dndbeyond.com/). Certains visuels (personnages, équipements) peuvent servir d'inspiration pour Aria Helper.
+
 [[image/DnD beyond perso.jpeg]]
+_"Character sheet" sur D&D Beyond_
+
 
 [[image/DnD stuff list.png]]
+_"Equipement" - Vue en layout 'list' sur D&D Beyond_
 
 ## Services offerts
 
