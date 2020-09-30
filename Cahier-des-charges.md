@@ -23,6 +23,5 @@ Durant les parties de jeu de rôle, la gestion des personnages (points de vie, s
 ## Services offerts
 
 
-# Exemple d'utilisation
-
-# Maquettes
+# Fin phase analyse
+La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Mockup-&-use-cases)
