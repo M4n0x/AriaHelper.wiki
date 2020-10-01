@@ -7,5 +7,12 @@ Le schéma des use case permet de définir et détailler les différents service
 _Schéma des usecase d'Aria Helper, 30.09.2020_
 
 ## Mock-ups
+//TODO mockups
 
 ## Planification
+La planification consiste en la séparation du projet en sous-tâche, dont la granularité est la plus petite possible. Ces tâches sont ensuite planifiées dans le temps dans un diagramme de Gantt.
+
+### Séparation des tâches [work packages]
+
+### Diagramme de Gantt
+//TODO Gantt
