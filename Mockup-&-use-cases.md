@@ -6,6 +6,10 @@ Le schéma des use case permet de définir et détailler les différents service
 [[image/Usecase Aria Helper.PNG]]
 _Schéma des usecase d'Aria Helper, 30.09.2020_
 
+## Work package
+Le découpage en work package sépare le projet en paquets de travail distincts. Sur le découpage d'Aria Helper ci-dessous, l'équipe a rajouté la priorité des tâches à effectuer, sur une échelle de 1 à 4.
+[[image/work package.jpeg]]
+
 ## Mock-ups
 //TODO mockups
 
