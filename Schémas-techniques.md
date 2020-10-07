@@ -19,4 +19,5 @@ Le découpage en work package sépare le projet en paquets de travail distincts.
 [[image/work package.jpeg]]
 
 ### Diagramme de Gantt
-//TODO Gantt
+Le diagramme de Gantt reprend le découpage en work package ci-dessus. Il décrit le planing temporel du projet.
+[[image/Gantt.jpeg]]
