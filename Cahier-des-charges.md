@@ -52,5 +52,5 @@ _"Equipement" - Vue en layout 'list' sur D&D Beyond_
     * Possibilité de distribuer des loots aux joueurs
     * Gérée par connexion wifi
 
-# Fin phase analyse
-La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Mockup-&-use-cases)
+# Suite de la phase analyse
+La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Mockup-&-use-cases) pour la partie graphique
