@@ -53,4 +53,4 @@ _"Equipement" - Vue en layout 'list' sur D&D Beyond_
     * Gérée par connexion wifi
 
 # Suite de la phase analyse
-La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Mockup-&-use-cases) pour la partie graphique
+La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Schémas-techniques) pour la partie graphique

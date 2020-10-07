@@ -13,6 +13,11 @@ _Schéma des usecase d'Aria Helper, 30.09.2020_
 La planification consiste en la séparation du projet en sous-tâche, dont la granularité est la plus petite possible. Ces tâches sont ensuite planifiées dans le temps dans un diagramme de Gantt.
 
 ### Séparation des tâches [work packages]
+Le découpage en work package sépare le projet en paquets de travail distincts. Sur le découpage d'Aria Helper ci-dessous, l'équipe a rajouté la priorité des tâches à effectuer, sur une échelle de 1 à 4.\
+\
+\
+[[image/work package.jpeg]]
 
 ### Diagramme de Gantt
-//TODO Gantt
+Le diagramme de Gantt reprend le découpage en work package ci-dessus. Il décrit le planing temporel du projet.
+[[image/Gantt.jpeg]]
