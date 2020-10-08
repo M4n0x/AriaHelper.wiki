@@ -9,9 +9,9 @@
 Le projet est accompagné de contraintes de développement, à choix parmi une liste fournie en phase d'analyse.\
 Contraintes respectées :
 
-* Persistance des données
-* Utilisation de capteurs
-* Communication wifi et NFC
+* Persistance des données : sauvegarde des états de personnages (sorts, équipements)
+* Utilisation de capteurs : génération d'entropie pour améliorer les jets de dés random
+* Communication wifi et NFC : échanges entre les joueurs
 
 # Principe
 
@@ -41,6 +41,7 @@ _"Equipement" - Vue en layout 'list' sur D&D Beyond_
         * Un "environnement" par personnage
 * Possibilité de lancer des dés
     * Au minimum : d6, d10, d100
+    * Génération d'entropie pour le lancer par l'utilisation de capteurs
 * Gestion de l'inventaire
     * Ajouter/Modifier/Supprimer un équipement
     * Gestion de l'argent : pièce de cuivre (pc), pièce d'argent (pa), pièce d'or (po)
@@ -52,5 +53,5 @@ _"Equipement" - Vue en layout 'list' sur D&D Beyond_
     * Possibilité de distribuer des loots aux joueurs
     * Gérée par connexion wifi
 
-# Suite de la phase analyse
-La phase d'analyse se poursuit avec les [maquettes & cas d'utilisation](Schémas-techniques) pour la partie graphique
+# Suite de la conception
+La phase de conception se poursuit avec les [maquettes & cas d'utilisation](Schémas-techniques) pour la partie analyse, et par les [maquettes](mockups) pour la partie design/apparence.
