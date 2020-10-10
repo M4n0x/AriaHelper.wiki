@@ -54,4 +54,4 @@ _"Equipement" - Vue en layout 'list' sur D&D Beyond_
     * Gérée par connexion wifi
 
 # Suite de la conception
-La phase de conception se poursuit avec les [maquettes & cas d'utilisation](Schémas-techniques) pour la partie analyse, et par les [maquettes](mockup) pour la partie design/apparence.
+La phase de conception se poursuit avec les [schémas techniques](Schémas-techniques) pour la partie analyse, et par les [maquettes](mockup) pour la partie design/apparence.
