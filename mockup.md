@@ -12,9 +12,9 @@ La seconde vue principale (Vue 1) de l'application représente la vue du sac du 
 * Un clic long sur un item de la liste le place en surbrillance et l'ajoute à la liste des objets sélectionnés. Un clic sur le bouton "NFC" transfert les objets ainsi sélectionnés via NFC.
 * Un clic court sur un item de la liste fait apparaitre son détail (Vue 3)
 * Un clic sur le bouton "trésor" déclenche la recherche d'un trésor par WIFI. Si un maitre de jeu 
-
 \
 [[image/mockup/Bag.png]]
+[[image/mockup/Main.png]]
 
 
 ### Préparation de loot (WIFI)
