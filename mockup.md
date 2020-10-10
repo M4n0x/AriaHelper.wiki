@@ -14,7 +14,6 @@ La seconde vue principale (Vue 1) de l'application représente la vue du sac du 
 * Un clic sur le bouton "trésor" déclenche la recherche d'un trésor par WIFI. Si un maitre de jeu 
 \
 [[image/mockup/Bag.png]]
-[[image/mockup/Bag.png]]
 
 ### Préparation de loot (WIFI)
 L'utilisateur peut préparer un coffre au trésor (Bouton "chest", n°1). Il a alors accès à la vue de création du coffre. Il peut ajouter des items et des pièces. Une fois que son coffre est prêt, il peut cliquer sur "partager". Tous les joueurs connectés sur le wifi de l'utilisateur reçoivent le contenu du coffre.\
