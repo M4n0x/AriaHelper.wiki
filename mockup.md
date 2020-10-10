@@ -19,10 +19,10 @@ Lorsque l'utilisateur clique sur un item, il est affiché à l'écran en détail
 ### Préparation de loot (WIFI)
 L'utilisateur peut préparer un coffre au trésor (Bouton "chest", n°1). Il a alors accès à la vue de création du coffre. Il peut ajouter des items et des pièces. Une fois que son coffre est prêt, il peut cliquer sur "partager". Tous les joueurs connectés sur le wifi de l'utilisateur reçoivent le contenu du coffre.\
 \
-[[image/mockup/bagNFC.PNG]]
+[[image/mockup/loot.PNG]]
 
 ### Demande de partage (NFC)
 L'utilisateur peut ajouter des items au sac NFC (Bouton "purse", n°2). Une fois qu'il clique sur le bouton purse, un message apparait, confirmant les items contenus dans le sac, et démarrant le capteur 
 A voir au développement : Ajout en drag'n'drop possible, Sinon simple ajout au clic.\
 \
-[[image/mockup/loot.PNG]]
+[[image/mockup/bagNFC.PNG]]
