@@ -14,10 +14,10 @@ Le meilleurs compromis est de rester sur la SDK 8.0. C'est un environnement sur 
 
 ## Annexe
 \
-[[image/ham8.0.PNG]]
+[[image/android/ham8.0.png]]
 \
-__Emoji hamburger, android 8.0__
+_Emoji hamburger, android 8.0_
 \
-[[image/ham8.1.PNG]]
+[[image/android/ham8.1.png]]
 \
-__Emoji hamburger, android 8.1__
+_Emoji hamburger, android 8.1_
