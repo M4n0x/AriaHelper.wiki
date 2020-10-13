@@ -16,8 +16,8 @@ Le meilleurs compromis est de rester sur la SDK 8.0. C'est un environnement sur 
 \
 [[image/android/ham8.0.png]]
 \
-_Emoji hamburger, android 8.0_
+_Emoji hamburger, android 8.0 (cheese below patty on google android 8.0)_
 \
 [[image/android/ham8.1.png]]
 \
-_Emoji hamburger, android 8.1_
+_Emoji hamburger, android 8.1 (cheese fixes, above patty)_
