@@ -1,6 +1,7 @@
 # Choix du SDK
 La première question à se poser lors du développement d'une application mobile est la version du SDK choisie.\
-En effet, chaque version apporte de nouvelles features, résous certains bugs, et offre de nouvelles possibilitées d'intégration hardware aux développeurs. Mais cela a un prix : L'application ne peut tourner que sur des appareils avec version d'android superieure ou égale à celle utilisée durant le développement.\
+En effet, chaque version apporte de nouvelles features, résous certains bugs, et offre de nouvelles possibilitées d'intégration hardware aux développeurs.\
+Mais cela a un prix : L'application ne peut tourner que sur des appareils avec version d'android superieure ou égale à celle utilisée durant le développement.
 
 ## Choix possibles
 * Les exercices de cours sont effectués sous [android 8.0 (Oreo)](https://developer.android.com/about/versions/oreo/android-8.0). Ce SDK a une compatibilité de devices de 60%, et offre toutes les fonctionnalitées dont a besoin Aria Helper, et a l'avantage d'être relativement connue du groupe de développement.
