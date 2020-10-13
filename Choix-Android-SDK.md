@@ -20,4 +20,4 @@ _Emoji hamburger, android 8.0 (cheese below patty on google android 8.0)_
 \
 [[image/android/ham8.1.png]]
 \
-_Emoji hamburger, android 8.1 (cheese fixes, above patty)_
+_Emoji hamburger, android 8.1 (cheese fixed, above patty)_
